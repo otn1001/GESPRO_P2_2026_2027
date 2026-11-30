@@ -5,3 +5,4 @@ Un integrante del grupo deberá hacer fork a este repositorio e invitar al resto
 Creación y organización proyecto base - Commit 1
 Mapa Base OSM - Commit 1
 Mapa Base OSM - Commit 2 (DEFINITIVO)
+Intro,resumen y palabras clave - Commit 1
