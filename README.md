@@ -3,4 +3,4 @@ Repositorio base para realizar la Práctica 2 de la asignatura de Gestión de Pr
 
 Un integrante del grupo deberá hacer fork a este repositorio e invitar al resto de integrantes como colaboradores.
 Creación y organización proyecto base - Commit 1
-Mapa Base OSM - Commit 1
+Mapa Base OSM - Commit 1 (DEF)
